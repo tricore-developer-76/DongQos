@@ -48,5 +48,11 @@ day[42] = good[ok]
 day[43] = good[ok]
 day[44] = good[ok]
 day[45] = good[ok]
+day[46] = good[ok]
+day[47] = good[ok]
+day[48] = good[ok]
+day[49] = good[ok]
+day[50] = good[ok]
+day[51] = good[ok]
 
 
