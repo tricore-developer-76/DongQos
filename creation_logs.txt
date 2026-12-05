@@ -29,6 +29,7 @@ day[22] = good[ok]
 day[23] = good[ok]
 day[24] = good[ok]
 day[25] = good[ok]
+created the QOS kernel skeleton 
 day[26] = good[ok]
 day[27] = good[ok]
 day[28] = good[ok]
@@ -54,5 +55,7 @@ day[48] = good[ok]
 day[49] = good[ok]
 day[50] = good[ok]
 day[51] = good[ok]
-
+day[52] = good[ok]
+day[53] = good[ok]
+day[54] = good[ok]
 
