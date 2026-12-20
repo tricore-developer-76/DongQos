@@ -73,4 +73,9 @@ day[62] = good[ok]
 day[63] = good[ok]
 day[64] = good[ok]
 day[65] = good[ok]
+day[66] = good[ok]
+day[67] = good[ok]
+day[68] = good[ok]
+day[69] = good[ok]
+
 
